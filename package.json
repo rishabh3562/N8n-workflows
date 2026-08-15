@@ -1,0 +1,13 @@
+{
+  "name": "n8n-workflows",
+  "private": true,
+  "version": "1.0.0",
+  "description": "n8n workflow exports, plus a guard script that checks for/cleans embedded credentials before they hit GitHub",
+  "bin": {
+    "n8n-guard": "./scripts/n8n-guard.js"
+  },
+  "scripts": {
+    "check-secrets": "node scripts/n8n-guard.js check",
+    "clean-secrets": "node scripts/n8n-guard.js clean"
+  }
+}

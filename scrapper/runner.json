@@ -1,0 +1,413 @@
+{
+  "nodes": [
+    {
+      "parameters": {
+        "options": {}
+      },
+      "id": "f2d33fd4-9e15-40d2-aaf3-24c5eebddbb9",
+      "name": "Loop over queries",
+      "type": "n8n-nodes-base.splitInBatches",
+      "position": [
+        80,
+        -144
+      ],
+      "typeVersion": 3
+    },
+    {
+      "parameters": {},
+      "id": "23002eaf-bb40-41d8-a2b3-f9d7c8fcbf14",
+      "name": "Run workflow",
+      "type": "n8n-nodes-base.manualTrigger",
+      "position": [
+        -160,
+        -144
+      ],
+      "typeVersion": 1
+    },
+    {
+      "parameters": {
+        "amount": 2
+      },
+      "id": "7ea171cc-6f2d-4df0-b61b-c38986e1b7a1",
+      "name": "Wait between executions",
+      "type": "n8n-nodes-base.wait",
+      "position": [
+        464,
+        -48
+      ],
+      "webhookId": "40eb11a9-0f7d-4932-993e-0052b69dbf9b",
+      "typeVersion": 1.1
+    },
+    {
+      "parameters": {
+        "workflowId": {
+          "__rl": true,
+          "value": "oEyEPZZDmsZ0TMFQ",
+          "mode": "list",
+          "cachedResultUrl": "/workflow/oEyEPZZDmsZ0TMFQ",
+          "cachedResultName": "scrapper"
+        },
+        "mode": "each",
+        "options": {
+          "waitForSubWorkflow": false
+        }
+      },
+      "id": "d360472a-5639-4f1a-8cd0-46ac545c90ab",
+      "name": "Execute scraper for query",
+      "type": "n8n-nodes-base.executeWorkflow",
+      "position": [
+        288,
+        -48
+      ],
+      "typeVersion": 1.1
+    }
+  ],
+  "connections": {
+    "Loop over queries": {
+      "main": [
+        [],
+        [
+          {
+            "node": "Execute scraper for query",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Run workflow": {
+      "main": [
+        [
+          {
+            "node": "Loop over queries",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Wait between executions": {
+      "main": [
+        [
+          {
+            "node": "Loop over queries",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Execute scraper for query": {
+      "main": [
+        [
+          {
+            "node": "Wait between executions",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "pinData": {
+    "Run workflow": [
+      {
+        "query": "koregaon+park+dentist"
+      },
+      {
+        "query": "viman+nagar+dentist"
+      },
+      {
+        "query": "kalyani+nagar+dentist"
+      },
+      {
+        "query": "kharadi+dentist"
+      },
+      {
+        "query": "hadapsar+dentist"
+      },
+      {
+        "query": "magarpatta+dentist"
+      },
+      {
+        "query": "wadgaon+sheri+dentist"
+      },
+      {
+        "query": "yerawada+dentist"
+      },
+      {
+        "query": "shivaji+nagar+dentist"
+      },
+      {
+        "query": "deccan+gymkhana+dentist"
+      },
+      {
+        "query": "fc+road+dentist"
+      },
+      {
+        "query": "camp+dentist"
+      },
+      {
+        "query": "bund+garden+dentist"
+      },
+      {
+        "query": "kothrud+dentist"
+      },
+      {
+        "query": "karve+nagar+dentist"
+      },
+      {
+        "query": "warje+dentist"
+      },
+      {
+        "query": "bavdhan+dentist"
+      },
+      {
+        "query": "aundh+dentist"
+      },
+      {
+        "query": "baner+dentist"
+      },
+      {
+        "query": "balewadi+dentist"
+      },
+      {
+        "query": "pashan+dentist"
+      },
+      {
+        "query": "sus+dentist"
+      },
+      {
+        "query": "wakad+dentist"
+      },
+      {
+        "query": "hinjewadi+dentist"
+      },
+      {
+        "query": "tathawade+dentist"
+      },
+      {
+        "query": "pimple+saudagar+dentist"
+      },
+      {
+        "query": "pimple+gurav+dentist"
+      },
+      {
+        "query": "pimple+nilakh+dentist"
+      },
+      {
+        "query": "sangvi+dentist"
+      },
+      {
+        "query": "dhanori+dentist"
+      },
+      {
+        "query": "vishrantwadi+dentist"
+      },
+      {
+        "query": "lohegaon+dentist"
+      },
+      {
+        "query": "charholi+dentist"
+      },
+      {
+        "query": "moshi+dentist"
+      },
+      {
+        "query": "bhosari+dentist"
+      },
+      {
+        "query": "chinchwad+dentist"
+      },
+      {
+        "query": "akurdi+dentist"
+      },
+      {
+        "query": "nigdi+dentist"
+      },
+      {
+        "query": "ravet+dentist"
+      },
+      {
+        "query": "punawale+dentist"
+      },
+      {
+        "query": "pimpri+dentist"
+      },
+      {
+        "query": "kasarwadi+dentist"
+      },
+      {
+        "query": "dange+chowk+dentist"
+      },
+      {
+        "query": "thergaon+dentist"
+      },
+      {
+        "query": "rahatani+dentist"
+      },
+      {
+        "query": "aundh+road+dentist"
+      },
+      {
+        "query": "model+colony+dentist"
+      },
+      {
+        "query": "prabhat+road+dentist"
+      },
+      {
+        "query": "bopodi+dentist"
+      },
+      {
+        "query": "khadki+dentist"
+      },
+      {
+        "query": "aundh+gaon+dentist"
+      },
+      {
+        "query": "balewadi+high+street+dentist"
+      },
+      {
+        "query": "pashan+sus+road+dentist"
+      },
+      {
+        "query": "bhugaon+dentist"
+      },
+      {
+        "query": "bhukum+dentist"
+      },
+      {
+        "query": "kondhwa+dentist"
+      },
+      {
+        "query": "wanowrie+dentist"
+      },
+      {
+        "query": "nibm+road+dentist"
+      },
+      {
+        "query": "undri+dentist"
+      },
+      {
+        "query": "pisoli+dentist"
+      },
+      {
+        "query": "dhanakawadi+dentist"
+      },
+      {
+        "query": "katraj+dentist"
+      },
+      {
+        "query": "bibwewadi+dentist"
+      },
+      {
+        "query": "sahakarnagar+dentist"
+      },
+      {
+        "query": "parvati+dentist"
+      },
+      {
+        "query": "swargate+dentist"
+      },
+      {
+        "query": "satara+road+dentist"
+      },
+      {
+        "query": "dhankawadi+dentist"
+      },
+      {
+        "query": "market+yard+dentist"
+      },
+      {
+        "query": "gultekdi+dentist"
+      },
+      {
+        "query": "mukund+nagar+dentist"
+      },
+      {
+        "query": "salisbury+park+dentist"
+      },
+      {
+        "query": "wanwadi+dentist"
+      },
+      {
+        "query": "fatima+nagar+dentist"
+      },
+      {
+        "query": "vishal+nagar+dentist"
+      },
+      {
+        "query": "aundh+annexe+dentist"
+      },
+      {
+        "query": "pimple+nilakh+road+dentist"
+      },
+      {
+        "query": "ravet+road+dentist"
+      },
+      {
+        "query": "talegaon+road+dentist"
+      },
+      {
+        "query": "dehu+road+dentist"
+      },
+      {
+        "query": "talegaon+dentist"
+      },
+      {
+        "query": "chakan+dentist"
+      },
+      {
+        "query": "pirangut+dentist"
+      },
+      {
+        "query": "paud+road+dentist"
+      },
+      {
+        "query": "erandwane+dentist"
+      },
+      {
+        "query": "nal+stop+dentist"
+      },
+      {
+        "query": "law+college+road+dentist"
+      },
+      {
+        "query": "senapati+bapat+road+dentist"
+      },
+      {
+        "query": "shastri+nagar+dentist"
+      },
+      {
+        "query": "kalyani+nagar+annexe+dentist"
+      },
+      {
+        "query": "mundhwa+dentist"
+      },
+      {
+        "query": "manjri+dentist"
+      },
+      {
+        "query": "shewalewadi+dentist"
+      },
+      {
+        "query": "wagholi+dentist"
+      },
+      {
+        "query": "kesnand+dentist"
+      },
+      {
+        "query": "lohegaon+road+dentist"
+      },
+      {
+        "query": "kharadi+annexe+dentist"
+      },
+      {
+        "query": "viman+nagar+annexe+dentist"
+      }
+    ]
+  },
+  "meta": {
+    "instanceId": "c5708b81613a1a6c560fef28396b7baf0b1e5b78f399bccf29c03f3a51c43f79"
+  }
+}

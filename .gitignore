@@ -1,0 +1,34 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+.qodo
+# Secrets / env
+.env
+.env.*
+*.pem
+*.key
+credentials*.json
+secrets*.json
+
+# Local n8n runtime state
+.n8n/
+database.sqlite
+n8n_data/
+
+# Node (in case tooling gets added later)
+node_modules/
+npm-debug.log*
+
+# Claude Code local-only files
+.claude/settings.local.json
+
+# Logs / temp
+*.log
+*.tmp
+
+# n8n-guard backups (made by `clean --write`; may contain the raw secret it just redacted)
+*.json.bak
